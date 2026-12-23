@@ -1,0 +1,2457 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              116.4716108,
+              39.915192
+            ],
+            [
+              116.4720264,
+              39.9151891
+            ],
+            [
+              116.4720642,
+              39.9133705
+            ],
+            [
+              116.4716486,
+              39.9133734
+            ],
+            [
+              116.4716108,
+              39.915192
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "红庙（14号线）",
+        "line": "14",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes",
+        "layer": "-1",
+        "location": "underground",
+        "source": "Georeferenced from OSM-based schematic (© OpenStreetMap contributors)",
+        "stroke": "#CA9A8E",
+        "fill": "#CA9A8E",
+        "fill-opacity": 0.35,
+        "stroke-width": 2.5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              116.4720419,
+              39.9144441
+            ],
+            [
+              116.4759534,
+              39.9142766
+            ],
+            [
+              116.4759604,
+              39.9139422
+            ],
+            [
+              116.4720489,
+              39.9141097
+            ],
+            [
+              116.4720419,
+              39.9144441
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "红庙（22号线/平谷线）",
+        "line": "22",
+        "railway": "construction",
+        "construction": "station",
+        "station": "subway",
+        "subway": "yes",
+        "layer": "-2",
+        "location": "underground",
+        "source": "Georeferenced from OSM-based schematic (© OpenStreetMap contributors)",
+        "stroke": "#F4C1CA",
+        "fill": "#F4C1CA",
+        "fill-opacity": 0.35,
+        "stroke-width": 2.5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.4758703,
+          39.9144179
+        ]
+      },
+      "properties": {
+        "name": "红庙B口",
+        "ref": "B",
+        "railway": "subway_entrance",
+        "station": "红庙",
+        "note": "东北侧，延静里西街西口",
+        "source": "Georeferenced from OSM-based schematic (© OpenStreetMap contributors)",
+        "marker-color": "#F4C1CA"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.4753223,
+          39.9137706
+        ]
+      },
+      "properties": {
+        "name": "红庙C口",
+        "ref": "C",
+        "railway": "subway_entrance",
+        "station": "红庙",
+        "note": "公交场站合建，含无障碍直梯",
+        "source": "Georeferenced from OSM-based schematic (© OpenStreetMap contributors)",
+        "marker-color": "#F4C1CA",
+        "elevator": "yes",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.4726568,
+          39.9139765
+        ]
+      },
+      "properties": {
+        "name": "红庙D口",
+        "ref": "D",
+        "railway": "subway_entrance",
+        "station": "红庙",
+        "note": "朝阳路南侧，柴家湾北",
+        "source": "Georeferenced from OSM-based schematic (© OpenStreetMap contributors)",
+        "marker-color": "#F4C1CA"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.4709264,
+          39.9140939
+        ]
+      },
+      "properties": {
+        "name": "红庙E口",
+        "ref": "E",
+        "railway": "subway_entrance",
+        "station": "红庙",
+        "note": "朝阳路南侧，首都经贸大学红庙校区东北",
+        "source": "Georeferenced from OSM-based schematic (© OpenStreetMap contributors)",
+        "marker-color": "#F4C1CA"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.4709153,
+          39.9146278
+        ]
+      },
+      "properties": {
+        "name": "红庙F口",
+        "ref": "F",
+        "railway": "subway_entrance",
+        "station": "红庙",
+        "note": "朝阳路北侧，金台里南",
+        "source": "Georeferenced from OSM-based schematic (© OpenStreetMap contributors)",
+        "marker-color": "#F4C1CA"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              116.481691,
+              39.9143389
+            ],
+            [
+              116.4854888,
+              39.9144712
+            ],
+            [
+              116.4854863,
+              39.914136
+            ],
+            [
+              116.4816885,
+              39.9140037
+            ],
+            [
+              116.481691,
+              39.9143389
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "慈云寺（22号线/平谷线）",
+        "line": "22",
+        "railway": "construction",
+        "station": "subway",
+        "subway": "yes",
+        "location": "underground",
+        "stroke": "#F4C1CA",
+        "stroke-width": 2.5,
+        "fill": "#F4C1CA",
+        "fill-opacity": 0.35,
+        "source": "Georeferenced from OSM-based schematic (© OpenStreetMap contributors)",
+        "construction": "station",
+        "layer": "-2"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.4823939,
+          39.9145309
+        ]
+      },
+      "properties": {
+        "name": "慈云寺A口",
+        "ref": "A",
+        "railway": "subway_entrance",
+        "station": "慈云寺",
+        "marker-color": "#F4C1CA",
+        "source": "Georeferenced from OSM-based schematic (© OpenStreetMap contributors)",
+        "elevator": "yes",
+        "wheelchair": "yes",
+        "note": "西北侧，直梯"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.4845799,
+          39.9148808
+        ]
+      },
+      "properties": {
+        "name": "慈云寺B口",
+        "ref": "B",
+        "railway": "subway_entrance",
+        "station": "慈云寺",
+        "marker-color": "#F4C1CA",
+        "source": "Georeferenced from OSM-based schematic (© OpenStreetMap contributors)",
+        "note": "东北侧，北京市纺织纤维检验所旁"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.4845797,
+          39.9136632
+        ]
+      },
+      "properties": {
+        "name": "慈云寺C口",
+        "ref": "C",
+        "railway": "subway_entrance",
+        "station": "慈云寺",
+        "marker-color": "#F4C1CA",
+        "source": "Georeferenced from OSM-based schematic (© OpenStreetMap contributors)",
+        "elevator": "yes",
+        "wheelchair": "yes",
+        "note": "东南侧，直梯"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.4822219,
+          39.9137989
+        ]
+      },
+      "properties": {
+        "name": "慈云寺D口",
+        "ref": "D",
+        "railway": "subway_entrance",
+        "station": "慈云寺",
+        "marker-color": "#F4C1CA",
+        "source": "Georeferenced from OSM-based schematic (© OpenStreetMap contributors)",
+        "note": "西南侧，中弘大厦北"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              116.5127644,
+              39.9155212
+            ],
+            [
+              116.5159482,
+              39.9158012
+            ],
+            [
+              116.5159858,
+              39.9155194
+            ],
+            [
+              116.5128017,
+              39.9152333
+            ],
+            [
+              116.5127644,
+              39.9155212
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "甘露园（22号线/平谷线）",
+        "line": "22",
+        "railway": "construction",
+        "station": "subway",
+        "subway": "yes",
+        "location": "underground",
+        "stroke": "#F4C1CA",
+        "stroke-width": 2.5,
+        "fill": "#F4C1CA",
+        "fill-opacity": 0.35,
+        "source": "Georeferenced from OSM-based schematic (© OpenStreetMap contributors)",
+        "construction": "station",
+        "layer": "-2"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.5144086,
+          39.9159526
+        ]
+      },
+      "properties": {
+        "name": "甘露园A口",
+        "ref": "A",
+        "railway": "subway_entrance",
+        "station": "甘露园",
+        "marker-color": "#F4C1CA",
+        "source": "Georeferenced from OSM-based schematic (© OpenStreetMap contributors)",
+        "elevator": "yes",
+        "wheelchair": "yes",
+        "note": "西北侧，直梯"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.516264,
+          39.9161717
+        ]
+      },
+      "properties": {
+        "name": "甘露园B口",
+        "ref": "B",
+        "railway": "subway_entrance",
+        "station": "甘露园",
+        "marker-color": "#F4C1CA",
+        "source": "Georeferenced from OSM-based schematic (© OpenStreetMap contributors)",
+        "note": "东北侧，宝成雅园南"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.5158976,
+          39.9153501
+        ]
+      },
+      "properties": {
+        "name": "甘露园C口",
+        "ref": "C",
+        "railway": "subway_entrance",
+        "station": "甘露园",
+        "marker-color": "#F4C1CA",
+        "source": "Georeferenced from OSM-based schematic (© OpenStreetMap contributors)",
+        "elevator": "yes",
+        "wheelchair": "yes",
+        "note": "东南侧，直梯"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.5149869,
+          39.9150712
+        ]
+      },
+      "properties": {
+        "name": "甘露园D口",
+        "ref": "D",
+        "railway": "subway_entrance",
+        "station": "甘露园",
+        "marker-color": "#F4C1CA",
+        "source": "Georeferenced from OSM-based schematic (© OpenStreetMap contributors)",
+        "note": "西南侧，甘露晴苑北"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              116.558451,
+              39.9149501
+            ],
+            [
+              116.562029,
+              39.9146489
+            ],
+            [
+              116.5619931,
+              39.9143893
+            ],
+            [
+              116.5584358,
+              39.9146959
+            ],
+            [
+              116.558451,
+              39.9149501
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "定福庄（22号线/平谷线）",
+        "line": "22",
+        "railway": "construction",
+        "station": "subway",
+        "subway": "yes",
+        "location": "underground",
+        "stroke": "#F4C1CA",
+        "stroke-width": 2.5,
+        "fill": "#F4C1CA",
+        "fill-opacity": 0.35,
+        "source": "Georeferenced from OSM-based schematic (© OpenStreetMap contributors)",
+        "construction": "station",
+        "layer": "-2"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.5586213,
+          39.9152896
+        ]
+      },
+      "properties": {
+        "name": "定福庄A口",
+        "ref": "A",
+        "railway": "subway_entrance",
+        "station": "定福庄",
+        "marker-color": "#F4C1CA",
+        "source": "Georeferenced from OSM-based schematic (© OpenStreetMap contributors)",
+        "elevator": "yes",
+        "wheelchair": "yes",
+        "note": "西北侧，直梯（石道碑北）"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.5611162,
+          39.9149353
+        ]
+      },
+      "properties": {
+        "name": "定福庄B口",
+        "ref": "B",
+        "railway": "subway_entrance",
+        "station": "定福庄",
+        "marker-color": "#F4C1CA",
+        "source": "Georeferenced from OSM-based schematic (© OpenStreetMap contributors)",
+        "note": "东北侧，北京水利水电学校南"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.5610359,
+          39.9142488
+        ]
+      },
+      "properties": {
+        "name": "定福庄C口",
+        "ref": "C",
+        "railway": "subway_entrance",
+        "station": "定福庄",
+        "marker-color": "#F4C1CA",
+        "source": "Georeferenced from OSM-based schematic (© OpenStreetMap contributors)",
+        "elevator": "yes",
+        "wheelchair": "yes",
+        "note": "东南侧，直梯（万东科技园北）"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              116.5922175,
+              39.9081937
+            ],
+            [
+              116.5941185,
+              39.9081454
+            ],
+            [
+              116.5941185,
+              39.9079703
+            ],
+            [
+              116.5922175,
+              39.9080186
+            ],
+            [
+              116.5922175,
+              39.9081937
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "管庄（1号线/八通线）",
+        "line": "八通线",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes",
+        "location": "surface",
+        "stroke": "#A4343A",
+        "stroke-width": 2.5,
+        "fill": "#A4343A",
+        "fill-opacity": 0.35,
+        "source": "Georeferenced from OSM-based schematic (© OpenStreetMap contributors)",
+        "layer": "1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              116.5953282,
+              39.9088335
+            ],
+            [
+              116.5987294,
+              39.9087369
+            ],
+            [
+              116.5987137,
+              39.9084713
+            ],
+            [
+              116.5953203,
+              39.9085679
+            ],
+            [
+              116.5953282,
+              39.9088335
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "管庄（22号线/平谷线）",
+        "line": "22",
+        "railway": "construction",
+        "station": "subway",
+        "subway": "yes",
+        "location": "underground",
+        "stroke": "#F4C1CA",
+        "stroke-width": 2.5,
+        "fill": "#F4C1CA",
+        "fill-opacity": 0.35,
+        "source": "Georeferenced from OSM-based schematic (© OpenStreetMap contributors)",
+        "construction": "station",
+        "layer": "-2"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.5925867,
+          39.9085257
+        ]
+      },
+      "properties": {
+        "name": "管庄A1口",
+        "ref": "A1",
+        "railway": "subway_entrance",
+        "station": "管庄",
+        "marker-color": "#A4343A",
+        "source": "Georeferenced from OSM-based schematic (© OpenStreetMap contributors)",
+        "note": "八通线西北"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.5930894,
+          39.9085257
+        ]
+      },
+      "properties": {
+        "name": "管庄A2口",
+        "ref": "A2",
+        "railway": "subway_entrance",
+        "station": "管庄",
+        "marker-color": "#A4343A",
+        "source": "Georeferenced from OSM-based schematic (© OpenStreetMap contributors)",
+        "note": "八通线北"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.5925082,
+          39.9076866
+        ]
+      },
+      "properties": {
+        "name": "管庄A3口",
+        "ref": "A3",
+        "railway": "subway_entrance",
+        "station": "管庄",
+        "marker-color": "#A4343A",
+        "source": "Georeferenced from OSM-based schematic (© OpenStreetMap contributors)",
+        "note": "八通线西南"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.593058,
+          39.9076745
+        ]
+      },
+      "properties": {
+        "name": "管庄A4口",
+        "ref": "A4",
+        "railway": "subway_entrance",
+        "station": "管庄",
+        "marker-color": "#A4343A",
+        "source": "Georeferenced from OSM-based schematic (© OpenStreetMap contributors)",
+        "note": "八通线南"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.5939299,
+          39.9085196
+        ]
+      },
+      "properties": {
+        "name": "管庄B1口",
+        "ref": "B1",
+        "railway": "subway_entrance",
+        "station": "管庄",
+        "marker-color": "#A4343A",
+        "source": "Georeferenced from OSM-based schematic (© OpenStreetMap contributors)",
+        "note": "八通线东北"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.5939299,
+          39.9076262
+        ]
+      },
+      "properties": {
+        "name": "管庄B2口",
+        "ref": "B2",
+        "railway": "subway_entrance",
+        "station": "管庄",
+        "marker-color": "#A4343A",
+        "source": "Georeferenced from OSM-based schematic (© OpenStreetMap contributors)",
+        "note": "八通线东南"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.5951318,
+          39.9089663
+        ]
+      },
+      "properties": {
+        "name": "管庄C口",
+        "ref": "C",
+        "railway": "subway_entrance",
+        "station": "管庄",
+        "marker-color": "#F4C1CA",
+        "source": "Georeferenced from OSM-based schematic (© OpenStreetMap contributors)",
+        "elevator": "yes",
+        "wheelchair": "yes",
+        "note": "22号线西北，直梯"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.5971191,
+          39.9090448
+        ]
+      },
+      "properties": {
+        "name": "管庄D口",
+        "ref": "D",
+        "railway": "subway_entrance",
+        "station": "管庄",
+        "marker-color": "#F4C1CA",
+        "source": "Georeferenced from OSM-based schematic (© OpenStreetMap contributors)",
+        "note": "22号线北，杨闸村绿地公园"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.5966714,
+          39.9084472
+        ]
+      },
+      "properties": {
+        "name": "管庄E1口",
+        "ref": "E1",
+        "railway": "subway_entrance",
+        "station": "管庄",
+        "marker-color": "#F4C1CA",
+        "source": "Georeferenced from OSM-based schematic (© OpenStreetMap contributors)",
+        "note": "22号线南，建国路北"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.5960194,
+          39.9075961
+        ]
+      },
+      "properties": {
+        "name": "管庄E2口",
+        "ref": "E2",
+        "railway": "subway_entrance",
+        "station": "管庄",
+        "marker-color": "#F4C1CA",
+        "source": "Georeferenced from OSM-based schematic (© OpenStreetMap contributors)",
+        "elevator": "yes",
+        "wheelchair": "yes",
+        "note": "22号线东南，直梯（兴会公园北）"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              116.6365065,
+              39.9122688
+            ],
+            [
+              116.6365277,
+              39.9120384
+            ],
+            [
+              116.6346955,
+              39.911751
+            ],
+            [
+              116.6346045,
+              39.9117664
+            ],
+            [
+              116.6345972,
+              39.9120021
+            ],
+            [
+              116.6365065,
+              39.9122688
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "永顺（22号线/平谷线）",
+        "line": "22",
+        "railway": "construction",
+        "construction": "station",
+        "station": "subway",
+        "subway": "yes",
+        "location": "underground",
+        "layer": "-2",
+        "stroke": "#F4C1CA",
+        "stroke-width": 2.5,
+        "fill": "#F4C1CA",
+        "fill-opacity": 0.35,
+        "source": "Georeferenced from OSM-based schematic (© OpenStreetMap contributors)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.6362463,
+          39.9123737
+        ]
+      },
+      "properties": {
+        "name": "永顺A口",
+        "ref": "A",
+        "railway": "subway_entrance",
+        "station": "永顺",
+        "marker-color": "#F4C1CA",
+        "source": "Georeferenced from OSM-based schematic (© OpenStreetMap contributors)",
+        "note": "车站北侧"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.6361329,
+          39.9118639
+        ]
+      },
+      "properties": {
+        "name": "永顺B口",
+        "ref": "B",
+        "railway": "subway_entrance",
+        "station": "永顺",
+        "marker-color": "#F4C1CA",
+        "source": "Georeferenced from OSM-based schematic (© OpenStreetMap contributors)",
+        "elevator": "yes",
+        "wheelchair": "yes",
+        "note": "车站南侧，直梯"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              116.6552621,
+              39.9184155
+            ],
+            [
+              116.6556289,
+              39.9184534
+            ],
+            [
+              116.6558599,
+              39.9167221
+            ],
+            [
+              116.655484,
+              39.9165621
+            ],
+            [
+              116.6552621,
+              39.9184155
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "运河商务区（通州北关，6号线）",
+        "line": "6",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes",
+        "location": "underground",
+        "layer": "-1",
+        "stroke": "#B58500",
+        "stroke-width": 2.5,
+        "fill": "#B58500",
+        "fill-opacity": 0.35,
+        "source": "Georeferenced from OSM-based schematic (© OpenStreetMap contributors)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              116.6543102,
+              39.91607
+            ],
+            [
+              116.6572949,
+              39.9173559
+            ],
+            [
+              116.6574604,
+              39.9171478
+            ],
+            [
+              116.6544446,
+              39.9158269
+            ],
+            [
+              116.6543102,
+              39.91607
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "运河商务区（通州北关，22号线/平谷线）",
+        "line": "22",
+        "railway": "construction",
+        "construction": "station",
+        "station": "subway",
+        "subway": "yes",
+        "location": "underground",
+        "layer": "-2",
+        "stroke": "#F4C1CA",
+        "stroke-width": 2.5,
+        "fill": "#F4C1CA",
+        "fill-opacity": 0.35,
+        "source": "Georeferenced from OSM-based schematic (© OpenStreetMap contributors)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.6546392,
+          39.9178894
+        ]
+      },
+      "properties": {
+        "name": "运河商务区A口",
+        "ref": "A",
+        "railway": "subway_entrance",
+        "station": "运河商务区",
+        "marker-color": "#B58500",
+        "source": "Georeferenced from OSM-based schematic (© OpenStreetMap contributors)",
+        "elevator": "yes",
+        "wheelchair": "yes",
+        "note": "西北侧（6号线），立体停车楼旁，直梯"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.6558149,
+          39.9184059
+        ]
+      },
+      "properties": {
+        "name": "运河商务区B口",
+        "ref": "B",
+        "railway": "subway_entrance",
+        "station": "运河商务区",
+        "marker-color": "#B58500",
+        "source": "Georeferenced from OSM-based schematic (© OpenStreetMap contributors)",
+        "note": "东北侧（6号线）"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.6557146,
+          39.9159526
+        ]
+      },
+      "properties": {
+        "name": "运河商务区C口",
+        "ref": "C",
+        "railway": "subway_entrance",
+        "station": "运河商务区",
+        "marker-color": "#F4C1CA",
+        "source": "Georeferenced from OSM-based schematic (© OpenStreetMap contributors)",
+        "note": "22号线东南侧"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.6553701,
+          39.9166951
+        ]
+      },
+      "properties": {
+        "name": "运河商务区D口",
+        "ref": "D",
+        "railway": "subway_entrance",
+        "station": "运河商务区",
+        "marker-color": "#B58500",
+        "source": "Georeferenced from OSM-based schematic (© OpenStreetMap contributors)",
+        "note": "6号线西南侧，下沉广场"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.6560997,
+          39.9170212
+        ]
+      },
+      "properties": {
+        "name": "运河商务区E口",
+        "ref": "E",
+        "railway": "subway_entrance",
+        "station": "运河商务区",
+        "marker-color": "#F4C1CA",
+        "source": "Georeferenced from OSM-based schematic (© OpenStreetMap contributors)",
+        "note": "22号线东北侧，下沉广场地下商业"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.6562808,
+          39.9161206
+        ]
+      },
+      "properties": {
+        "name": "运河商务区F口",
+        "ref": "F",
+        "railway": "subway_entrance",
+        "station": "运河商务区",
+        "marker-color": "#F4C1CA",
+        "source": "Georeferenced from OSM-based schematic (© OpenStreetMap contributors)",
+        "note": "22号线东南侧"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.6542388,
+          39.9161948
+        ]
+      },
+      "properties": {
+        "name": "运河商务区G口",
+        "ref": "G",
+        "railway": "subway_entrance",
+        "station": "运河商务区",
+        "marker-color": "#F4C1CA",
+        "source": "Georeferenced from OSM-based schematic (© OpenStreetMap contributors)",
+        "elevator": "yes",
+        "wheelchair": "yes",
+        "note": "22号线西北侧，下沉广场，直梯"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              116.6758435,
+              39.9130608
+            ],
+            [
+              116.6759443,
+              39.9130964
+            ],
+            [
+              116.6793738,
+              39.9107004
+            ],
+            [
+              116.6791058,
+              39.9104377
+            ],
+            [
+              116.6756481,
+              39.9128107
+            ],
+            [
+              116.6756166,
+              39.9128772
+            ],
+            [
+              116.6758435,
+              39.9130608
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "芙蓉西路（22号线/平谷线）",
+        "line": "22",
+        "railway": "construction",
+        "construction": "station",
+        "station": "subway",
+        "subway": "yes",
+        "location": "underground",
+        "layer": "-2",
+        "stroke": "#F4C1CA",
+        "stroke-width": 2.5,
+        "fill": "#F4C1CA",
+        "fill-opacity": 0.35,
+        "source": "Georeferenced from OSM-based schematic (© OpenStreetMap contributors)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.6764775,
+          39.9120986
+        ]
+      },
+      "properties": {
+        "name": "芙蓉西路A口",
+        "ref": "A",
+        "railway": "subway_entrance",
+        "station": "芙蓉西路",
+        "marker-color": "#F4C1CA",
+        "source": "Georeferenced from OSM-based schematic (© OpenStreetMap contributors)",
+        "note": "车站西北侧"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.6775395,
+          39.9122958
+        ]
+      },
+      "properties": {
+        "name": "芙蓉西路B口",
+        "ref": "B",
+        "railway": "subway_entrance",
+        "station": "芙蓉西路",
+        "marker-color": "#F4C1CA",
+        "source": "Georeferenced from OSM-based schematic (© OpenStreetMap contributors)",
+        "note": "商业一体化（与通州合生汇合建）"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.6787922,
+          39.911224
+        ]
+      },
+      "properties": {
+        "name": "芙蓉西路C口",
+        "ref": "C",
+        "railway": "subway_entrance",
+        "station": "芙蓉西路",
+        "marker-color": "#F4C1CA",
+        "source": "Georeferenced from OSM-based schematic (© OpenStreetMap contributors)",
+        "note": "车站东北侧"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.6783472,
+          39.9107891
+        ]
+      },
+      "properties": {
+        "name": "芙蓉西路D口",
+        "ref": "D",
+        "railway": "subway_entrance",
+        "station": "芙蓉西路",
+        "marker-color": "#F4C1CA",
+        "source": "Georeferenced from OSM-based schematic (© OpenStreetMap contributors)",
+        "elevator": "yes",
+        "wheelchair": "yes",
+        "note": "车站东南侧，直梯"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              116.7163841,
+              39.9091918
+            ],
+            [
+              116.7195295,
+              39.9092539
+            ],
+            [
+              116.7195367,
+              39.9090425
+            ],
+            [
+              116.7163995,
+              39.9089677
+            ],
+            [
+              116.7163841,
+              39.9091918
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "潞源（政务中心，22号线/平谷线）",
+        "line": "22",
+        "railway": "construction",
+        "construction": "station",
+        "station": "subway",
+        "subway": "yes",
+        "location": "underground",
+        "layer": "-2",
+        "stroke": "#F4C1CA",
+        "stroke-width": 2.5,
+        "fill": "#F4C1CA",
+        "fill-opacity": 0.35,
+        "source": "Georeferenced from OSM-based schematic (© OpenStreetMap contributors)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.7169591,
+          39.9093137
+        ]
+      },
+      "properties": {
+        "name": "潞源A口",
+        "ref": "A",
+        "railway": "subway_entrance",
+        "station": "潞源",
+        "marker-color": "#F4C1CA",
+        "source": "Georeferenced from OSM-based schematic (© OpenStreetMap contributors)",
+        "elevator": "yes",
+        "wheelchair": "yes",
+        "note": "西北侧，直梯"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.7193594,
+          39.9093474
+        ]
+      },
+      "properties": {
+        "name": "潞源B口",
+        "ref": "B",
+        "railway": "subway_entrance",
+        "station": "潞源",
+        "marker-color": "#F4C1CA",
+        "source": "Georeferenced from OSM-based schematic (© OpenStreetMap contributors)",
+        "note": "东北侧"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.7193681,
+          39.9087674
+        ]
+      },
+      "properties": {
+        "name": "潞源C口",
+        "ref": "C",
+        "railway": "subway_entrance",
+        "station": "潞源",
+        "marker-color": "#F4C1CA",
+        "source": "Georeferenced from OSM-based schematic (© OpenStreetMap contributors)",
+        "elevator": "yes",
+        "wheelchair": "yes",
+        "note": "东南侧，直梯"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.7175551,
+          39.9086858
+        ]
+      },
+      "properties": {
+        "name": "潞源D口",
+        "ref": "D",
+        "railway": "subway_entrance",
+        "station": "潞源",
+        "marker-color": "#F4C1CA",
+        "source": "Georeferenced from OSM-based schematic (© OpenStreetMap contributors)",
+        "note": "西南侧"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              116.7305855,
+              39.9096923
+            ],
+            [
+              116.7306221,
+              39.9093712
+            ],
+            [
+              116.7265086,
+              39.9091486
+            ],
+            [
+              116.7264239,
+              39.9091941
+            ],
+            [
+              116.7264131,
+              39.9094572
+            ],
+            [
+              116.726472,
+              39.9094761
+            ],
+            [
+              116.7305855,
+              39.9096923
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "潞源东（22号线/平谷线）",
+        "line": "22",
+        "railway": "construction",
+        "construction": "station",
+        "station": "subway",
+        "subway": "yes",
+        "location": "underground",
+        "layer": "-2",
+        "stroke": "#F4C1CA",
+        "stroke-width": 2.5,
+        "fill": "#F4C1CA",
+        "fill-opacity": 0.35,
+        "source": "Georeferenced from OSM-based schematic (© OpenStreetMap contributors)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.7290261,
+          39.909706
+        ]
+      },
+      "properties": {
+        "name": "潞源东A口",
+        "ref": "A",
+        "railway": "subway_entrance",
+        "station": "潞源东",
+        "marker-color": "#F4C1CA",
+        "source": "Georeferenced from OSM-based schematic (© OpenStreetMap contributors)",
+        "elevator": "yes",
+        "wheelchair": "yes",
+        "note": "西北侧，直梯"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.7323565,
+          39.9096958
+        ]
+      },
+      "properties": {
+        "name": "潞源东B1口",
+        "ref": "B1",
+        "railway": "subway_entrance",
+        "station": "潞源东",
+        "marker-color": "#F4C1CA",
+        "source": "Georeferenced from OSM-based schematic (© OpenStreetMap contributors)",
+        "elevator": "yes",
+        "wheelchair": "yes",
+        "note": "东北侧，直梯"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.7325627,
+          39.9091721
+        ]
+      },
+      "properties": {
+        "name": "潞源东B2口",
+        "ref": "B2",
+        "railway": "subway_entrance",
+        "station": "潞源东",
+        "marker-color": "#F4C1CA",
+        "source": "Georeferenced from OSM-based schematic (© OpenStreetMap contributors)",
+        "note": "东南侧"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.7288335,
+          39.9089725
+        ]
+      },
+      "properties": {
+        "name": "潞源东D口",
+        "ref": "D",
+        "railway": "subway_entrance",
+        "station": "潞源东",
+        "marker-color": "#F4C1CA",
+        "source": "Georeferenced from OSM-based schematic (© OpenStreetMap contributors)",
+        "note": "西南侧"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              116.809874,
+              39.9342897
+            ],
+            [
+              116.8100032,
+              39.9342552
+            ],
+            [
+              116.8108782,
+              39.9290906
+            ],
+            [
+              116.8099956,
+              39.928956
+            ],
+            [
+              116.8098376,
+              39.9289909
+            ],
+            [
+              116.8089753,
+              39.9340557
+            ],
+            [
+              116.8090355,
+              39.9341989
+            ],
+            [
+              116.809874,
+              39.9342897
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "燕郊（22号线/平谷线）",
+        "line": "22",
+        "railway": "construction",
+        "construction": "station",
+        "station": "subway",
+        "subway": "yes",
+        "location": "underground",
+        "layer": "-2",
+        "stroke": "#F4C1CA",
+        "stroke-width": 2.5,
+        "fill": "#F4C1CA",
+        "fill-opacity": 0.35,
+        "source": "Georeferenced from OSM-based schematic (© OpenStreetMap contributors)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.8086215,
+          39.9339371
+        ]
+      },
+      "properties": {
+        "name": "燕郊A口",
+        "ref": "A",
+        "railway": "subway_entrance",
+        "station": "燕郊",
+        "marker-color": "#F4C1CA",
+        "source": "Georeferenced from OSM-based schematic (© OpenStreetMap contributors)",
+        "note": "西北侧（迎宾路西），金燕SOHO商业广场旁"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.8102296,
+          39.9342174
+        ]
+      },
+      "properties": {
+        "name": "燕郊B口",
+        "ref": "B",
+        "railway": "subway_entrance",
+        "station": "燕郊",
+        "marker-color": "#F4C1CA",
+        "source": "Georeferenced from OSM-based schematic (© OpenStreetMap contributors)",
+        "note": "东北侧（迎宾路东）"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.810743,
+          39.9313814
+        ]
+      },
+      "properties": {
+        "name": "燕郊C口",
+        "ref": "C",
+        "railway": "subway_entrance",
+        "station": "燕郊",
+        "marker-color": "#F4C1CA",
+        "source": "Georeferenced from OSM-based schematic (© OpenStreetMap contributors)",
+        "elevator": "yes",
+        "wheelchair": "yes",
+        "note": "东南侧，直梯"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.8091753,
+          39.9311943
+        ]
+      },
+      "properties": {
+        "name": "燕郊D口",
+        "ref": "D",
+        "railway": "subway_entrance",
+        "station": "燕郊",
+        "marker-color": "#F4C1CA",
+        "source": "Georeferenced from OSM-based schematic (© OpenStreetMap contributors)",
+        "note": "西南侧，商业"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              116.8064098,
+              39.9720007
+            ],
+            [
+              116.806673,
+              39.971936
+            ],
+            [
+              116.8068322,
+              39.96992
+            ],
+            [
+              116.8063724,
+              39.9698824
+            ],
+            [
+              116.8061801,
+              39.9719498
+            ],
+            [
+              116.8064098,
+              39.9720007
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "神威大街（22号线/平谷线）",
+        "line": "22",
+        "railway": "construction",
+        "construction": "station",
+        "station": "subway",
+        "subway": "yes",
+        "location": "underground",
+        "layer": "-2",
+        "stroke": "#F4C1CA",
+        "stroke-width": 2.5,
+        "fill": "#F4C1CA",
+        "fill-opacity": 0.35,
+        "source": "Georeferenced from OSM-based schematic (© OpenStreetMap contributors)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.8058584,
+          39.9719068
+        ]
+      },
+      "properties": {
+        "name": "神威大街A口",
+        "ref": "A",
+        "railway": "subway_entrance",
+        "station": "神威大街",
+        "marker-color": "#F4C1CA",
+        "source": "Georeferenced from OSM-based schematic (© OpenStreetMap contributors)",
+        "elevator": "yes",
+        "wheelchair": "yes",
+        "note": "西北侧，直梯"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.8069508,
+          39.9719046
+        ]
+      },
+      "properties": {
+        "name": "神威大街B口",
+        "ref": "B",
+        "railway": "subway_entrance",
+        "station": "神威大街",
+        "marker-color": "#F4C1CA",
+        "source": "Georeferenced from OSM-based schematic (© OpenStreetMap contributors)",
+        "note": "东北侧"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.8070503,
+          39.9702804
+        ]
+      },
+      "properties": {
+        "name": "神威大街C口",
+        "ref": "C",
+        "railway": "subway_entrance",
+        "station": "神威大街",
+        "marker-color": "#F4C1CA",
+        "source": "Georeferenced from OSM-based schematic (© OpenStreetMap contributors)",
+        "note": "东南侧"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.80605,
+          39.9702528
+        ]
+      },
+      "properties": {
+        "name": "神威大街D口",
+        "ref": "D",
+        "railway": "subway_entrance",
+        "station": "神威大街",
+        "marker-color": "#F4C1CA",
+        "source": "Georeferenced from OSM-based schematic (© OpenStreetMap contributors)",
+        "elevator": "yes",
+        "wheelchair": "yes",
+        "note": "西南侧，直梯"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              116.8049301,
+              39.9926245
+            ],
+            [
+              116.8055379,
+              39.9925854
+            ],
+            [
+              116.8055093,
+              39.9889649
+            ],
+            [
+              116.8049018,
+              39.988965
+            ],
+            [
+              116.8049301,
+              39.9926245
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "潮白大街（22号线/平谷线）",
+        "line": "22",
+        "railway": "construction",
+        "construction": "station",
+        "station": "subway",
+        "subway": "yes",
+        "location": "underground",
+        "layer": "-2",
+        "stroke": "#F4C1CA",
+        "stroke-width": 2.5,
+        "fill": "#F4C1CA",
+        "fill-opacity": 0.35,
+        "source": "Georeferenced from OSM-based schematic (© OpenStreetMap contributors)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.8044591,
+          39.9920965
+        ]
+      },
+      "properties": {
+        "name": "潮白大街A口",
+        "ref": "A",
+        "railway": "subway_entrance",
+        "station": "潮白大街",
+        "marker-color": "#F4C1CA",
+        "source": "Georeferenced from OSM-based schematic (© OpenStreetMap contributors)",
+        "elevator": "yes",
+        "wheelchair": "yes",
+        "note": "西北侧，直梯"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.8058212,
+          39.9920637
+        ]
+      },
+      "properties": {
+        "name": "潮白大街B口",
+        "ref": "B",
+        "railway": "subway_entrance",
+        "station": "潮白大街",
+        "marker-color": "#F4C1CA",
+        "source": "Georeferenced from OSM-based schematic (© OpenStreetMap contributors)",
+        "note": "东北侧"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.8058335,
+          39.9897616
+        ]
+      },
+      "properties": {
+        "name": "潮白大街C口",
+        "ref": "C",
+        "railway": "subway_entrance",
+        "station": "潮白大街",
+        "marker-color": "#F4C1CA",
+        "source": "Georeferenced from OSM-based schematic (© OpenStreetMap contributors)",
+        "elevator": "yes",
+        "wheelchair": "yes",
+        "note": "东南侧，直梯"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.8046171,
+          39.9897139
+        ]
+      },
+      "properties": {
+        "name": "潮白大街D口",
+        "ref": "D",
+        "railway": "subway_entrance",
+        "station": "潮白大街",
+        "marker-color": "#F4C1CA",
+        "source": "Georeferenced from OSM-based schematic (© OpenStreetMap contributors)",
+        "note": "西南侧"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              116.854332,
+              40.002411
+            ],
+            [
+              116.8591149,
+              40.0025038
+            ],
+            [
+              116.8591677,
+              40.0017601
+            ],
+            [
+              116.8543861,
+              40.0017443
+            ],
+            [
+              116.854332,
+              40.002411
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "高楼（22号线/平谷线）",
+        "line": "22",
+        "railway": "construction",
+        "construction": "station",
+        "station": "subway",
+        "subway": "yes",
+        "location": "underground",
+        "layer": "-2",
+        "stroke": "#F4C1CA",
+        "stroke-width": 2.5,
+        "fill": "#F4C1CA",
+        "fill-opacity": 0.35,
+        "source": "Georeferenced from OSM-based schematic (© OpenStreetMap contributors)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.8544034,
+          40.0027186
+        ]
+      },
+      "properties": {
+        "name": "高楼A口",
+        "ref": "A",
+        "railway": "subway_entrance",
+        "station": "高楼",
+        "marker-color": "#F4C1CA",
+        "source": "Georeferenced from OSM-based schematic (© OpenStreetMap contributors)",
+        "elevator": "yes",
+        "wheelchair": "yes",
+        "note": "西北侧，直梯"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.856349,
+          40.0027274
+        ]
+      },
+      "properties": {
+        "name": "高楼B口",
+        "ref": "B",
+        "railway": "subway_entrance",
+        "station": "高楼",
+        "marker-color": "#F4C1CA",
+        "source": "Georeferenced from OSM-based schematic (© OpenStreetMap contributors)",
+        "note": "东北侧"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.8558784,
+          40.0012925
+        ]
+      },
+      "properties": {
+        "name": "高楼C口",
+        "ref": "C",
+        "railway": "subway_entrance",
+        "station": "高楼",
+        "marker-color": "#F4C1CA",
+        "source": "Georeferenced from OSM-based schematic (© OpenStreetMap contributors)",
+        "note": "东南侧"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.8543809,
+          40.0014495
+        ]
+      },
+      "properties": {
+        "name": "高楼D口",
+        "ref": "D",
+        "railway": "subway_entrance",
+        "station": "高楼",
+        "marker-color": "#F4C1CA",
+        "source": "Georeferenced from OSM-based schematic (© OpenStreetMap contributors)",
+        "note": "西南侧"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              117.0653946,
+              40.1491339
+            ],
+            [
+              117.0653654,
+              40.1488304
+            ],
+            [
+              117.0617494,
+              40.1488688
+            ],
+            [
+              117.0617928,
+              40.1491939
+            ],
+            [
+              117.0653381,
+              40.149199
+            ],
+            [
+              117.0653946,
+              40.1491339
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "农业创新港（国农港，22号线/平谷线）",
+        "line": "22",
+        "railway": "construction",
+        "construction": "station",
+        "station": "subway",
+        "subway": "yes",
+        "location": "underground",
+        "layer": "-2",
+        "stroke": "#F4C1CA",
+        "stroke-width": 2.5,
+        "fill": "#F4C1CA",
+        "fill-opacity": 0.35,
+        "source": "Georeferenced from OSM-based schematic (© OpenStreetMap contributors)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.0623728,
+          40.1486781
+        ]
+      },
+      "properties": {
+        "name": "农业创新港A口",
+        "ref": "A",
+        "railway": "subway_entrance",
+        "station": "农业创新港",
+        "marker-color": "#F4C1CA",
+        "source": "Georeferenced from OSM-based schematic (© OpenStreetMap contributors)",
+        "note": "车站西南侧"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.0647018,
+          40.149367
+        ]
+      },
+      "properties": {
+        "name": "农业创新港B口",
+        "ref": "B",
+        "railway": "subway_entrance",
+        "station": "农业创新港",
+        "marker-color": "#F4C1CA",
+        "source": "Georeferenced from OSM-based schematic (© OpenStreetMap contributors)",
+        "elevator": "yes",
+        "wheelchair": "yes",
+        "note": "车站东北侧，直梯"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              117.0853783,
+              40.1487697
+            ],
+            [
+              117.0909304,
+              40.1488434
+            ],
+            [
+              117.0910248,
+              40.1488085
+            ],
+            [
+              117.0910252,
+              40.1485713
+            ],
+            [
+              117.0854102,
+              40.1484972
+            ],
+            [
+              117.0853783,
+              40.1487697
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "平谷（22号线/平谷线）",
+        "line": "22",
+        "railway": "construction",
+        "construction": "station",
+        "station": "subway",
+        "subway": "yes",
+        "location": "underground",
+        "layer": "-2",
+        "stroke": "#F4C1CA",
+        "stroke-width": 2.5,
+        "fill": "#F4C1CA",
+        "fill-opacity": 0.35,
+        "source": "Georeferenced from OSM-based schematic (© OpenStreetMap contributors)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.0883506,
+          40.148974
+        ]
+      },
+      "properties": {
+        "name": "平谷A口",
+        "ref": "A",
+        "railway": "subway_entrance",
+        "station": "平谷",
+        "marker-color": "#F4C1CA",
+        "source": "Georeferenced from OSM-based schematic (© OpenStreetMap contributors)",
+        "note": "车站北侧，预留口旁"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.0896325,
+          40.148965
+        ]
+      },
+      "properties": {
+        "name": "平谷B口",
+        "ref": "B",
+        "railway": "subway_entrance",
+        "station": "平谷",
+        "marker-color": "#F4C1CA",
+        "source": "Georeferenced from OSM-based schematic (© OpenStreetMap contributors)",
+        "elevator": "yes",
+        "wheelchair": "yes",
+        "note": "车站北侧偏东，直梯"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.0893198,
+          40.1479548
+        ]
+      },
+      "properties": {
+        "name": "平谷C口",
+        "ref": "C",
+        "railway": "subway_entrance",
+        "station": "平谷",
+        "marker-color": "#F4C1CA",
+        "source": "Georeferenced from OSM-based schematic (© OpenStreetMap contributors)",
+        "note": "车站南侧偏东（西环路东）"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.0874005,
+          40.148167
+        ]
+      },
+      "properties": {
+        "name": "平谷D口",
+        "ref": "D",
+        "railway": "subway_entrance",
+        "station": "平谷",
+        "marker-color": "#F4C1CA",
+        "source": "Georeferenced from OSM-based schematic (© OpenStreetMap contributors)",
+        "note": "车站南侧，地下商业"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.085804,
+          40.1482271
+        ]
+      },
+      "properties": {
+        "name": "平谷E口",
+        "ref": "E",
+        "railway": "subway_entrance",
+        "station": "平谷",
+        "marker-color": "#F4C1CA",
+        "source": "Georeferenced from OSM-based schematic (© OpenStreetMap contributors)",
+        "elevator": "yes",
+        "wheelchair": "yes",
+        "note": "车站南侧偏西，直梯"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              116.6997353,
+              39.9061683
+            ],
+            [
+              116.6996398,
+              39.906168
+            ],
+            [
+              116.6981521,
+              39.9050101
+            ],
+            [
+              116.6984552,
+              39.9047637
+            ],
+            [
+              116.6999906,
+              39.905938
+            ],
+            [
+              116.6997353,
+              39.9061683
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "副中心站（22号线/平谷线）",
+        "line": "22",
+        "railway": "construction",
+        "construction": "station",
+        "station": "subway",
+        "subway": "yes",
+        "layer": "-2",
+        "location": "underground",
+        "stroke": "#F4C1CA",
+        "stroke-width": 2.5,
+        "fill": "#F4C1CA",
+        "fill-opacity": 0.4,
+        "source": "Hand-drawn by user on OSM base map (© OpenStreetMap contributors)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              116.6992176,
+              39.9053346
+            ],
+            [
+              116.6988894,
+              39.9050697
+            ],
+            [
+              116.6987551,
+              39.9037829
+            ],
+            [
+              116.7003608,
+              39.9025636
+            ],
+            [
+              116.700642,
+              39.9025565
+            ],
+            [
+              116.7008443,
+              39.9023057
+            ],
+            [
+              116.7012794,
+              39.9023074
+            ],
+            [
+              116.7012472,
+              39.9024209
+            ],
+            [
+              116.7007845,
+              39.9028208
+            ],
+            [
+              116.7008003,
+              39.9028736
+            ],
+            [
+              116.6991414,
+              39.9041171
+            ],
+            [
+              116.6991201,
+              39.9041698
+            ],
+            [
+              116.6992707,
+              39.9053186
+            ],
+            [
+              116.6992176,
+              39.9053346
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "副中心站—北运河东（M101换乘通廊/站体）",
+        "line": "M101",
+        "railway": "construction",
+        "construction": "station",
+        "station": "subway",
+        "subway": "yes",
+        "layer": "-2",
+        "location": "underground",
+        "stroke": "#8E9299",
+        "stroke-width": 2.5,
+        "fill": "#8E9299",
+        "fill-opacity": 0.4,
+        "source": "Hand-drawn by user on OSM base map (© OpenStreetMap contributors)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              116.70016,
+              39.9022748
+            ],
+            [
+              116.7001716,
+              39.9019096
+            ],
+            [
+              116.702453,
+              39.9019263
+            ],
+            [
+              116.702452,
+              39.9022834
+            ],
+            [
+              116.70016,
+              39.9022748
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "北运河东（6号线）",
+        "line": "6",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes",
+        "layer": "-1",
+        "location": "underground",
+        "stroke": "#B58500",
+        "stroke-width": 2.5,
+        "fill": "#B58500",
+        "fill-opacity": 0.4,
+        "source": "Hand-drawn by user on OSM base map (© OpenStreetMap contributors)"
+      }
+    }
+  ]
+}
