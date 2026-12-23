@@ -1,0 +1,88 @@
+name: Build BJSubway-Station IPA
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: xcode-27
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Install XcodeGen
+        run: |
+          set -euo pipefail
+          if ! command -v xcodegen >/dev/null 2>&1; then
+            brew install xcodegen
+          fi
+          xcodegen --version
+
+      - name: Validate bundled JSON
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import json
+          for path in [
+              "Resources/bj-full.json",
+              "Resources/lines.json",
+              "Resources/beijing_line22_17stations_full_osm.geojson",
+          ]:
+              with open(path, encoding="utf-8") as f:
+                  data = json.load(f)
+              print(path, "OK", type(data).__name__)
+          PY
+
+      - name: Generate Xcode project
+        run: xcodegen generate
+
+      - name: Build unsigned IPA
+        run: |
+          set -euo pipefail
+          echo "== Xcode =="
+          xcodebuild -version
+          xcrun -sdk iphoneos --show-sdk-version
+          echo "== Build =="
+          xcodebuild \
+            -project BJSubwayStation.xcodeproj \
+            -scheme BJSubwayStation \
+            -configuration Release \
+            -sdk iphoneos \
+            -derivedDataPath build \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGN_IDENTITY="" \
+            build
+          echo "== Package IPA =="
+          APP_PATH=$(find build/Build/Products/Release-iphoneos -maxdepth 1 -name "*.app" | head -n 1)
+          echo "APP_PATH=$APP_PATH"
+          test -n "$APP_PATH"
+          rm -rf build/Payload build/BJSubway-Station.ipa
+          mkdir -p build/Payload
+          cp -R "$APP_PATH" build/Payload/
+          cd build
+          zip -r -y BJSubway-Station.ipa Payload
+          ls -lh BJSubway-Station.ipa
+          echo "== Verify IPA contents =="
+          python3 - <<'PY'
+          import zipfile
+          z = zipfile.ZipFile("BJSubway-Station.ipa")
+          names = z.namelist()
+          assert any(n.endswith("/Info.plist") for n in names), "Info.plist missing"
+          assert any(n.endswith("/bj-full.json") for n in names), "bj-full.json missing"
+          assert any(n.endswith("/lines.json") for n in names), "lines.json missing"
+          assert any(n.endswith(".geojson") for n in names), "Line 22 geojson missing"
+          assert any(n.endswith("/Assets.car") for n in names), "Assets.car missing"
+          assert any("AppIcon" in n for n in names), "AppIcon missing"
+          print("IPA entries:", len(names))
+          PY
+
+      - name: Upload IPA artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: BJSubway-Station-ipa
+          path: build/BJSubway-Station.ipa
+          if-no-files-found: error
